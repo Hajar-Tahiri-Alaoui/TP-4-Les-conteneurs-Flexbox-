@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>TP4</title>
+<link rel="stylesheet" href="style1.css">    
+</head> 
+<body>
+<div class="container">    
+<div class="box ">
+     <img src="FLOWER.1.jpeg" alt="Image 1">
+     <h2> Hibiscus</h2>
+     <p>Les fleurs de beauté et de délicatesse, exprimant l'amour et l'admiration.</p>
+     <button>voir plus </button>
+</div>
+<div class="box ">
+    <img src ="FLOWER.2.jpeg" alt =" Image 2">
+    <h2> Muguet </h2>
+    <p>Les Fleurs des nouveaux départs et symbole de pureté et d'innocence</p>
+    <button>voir plus </button>
+</div>   
+<div class="box ">
+    <img src ="FLOWER.3.jpeg" alt =" Image 3">
+    <h2> Lavande</h2>
+    <p> Découvrez les significations de la plante violette et ses effets apaisants et relaxants.</p>
+    <button>voir plus </button> 
+</div>
+<div class="box ">
+    <img src="FLOWER.4.jpeg" alt="Image 4">
+    <h2> Marguerite </h2>
+    <p>Explorez la simplicité à travers la marguerite et le symbole de la sincérité</p>
+    <button>voir plus </button>
+</div>
+</div>
+</body>
+</html>
